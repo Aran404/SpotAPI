@@ -137,7 +137,7 @@ def build_server(
         compact: bool = False,
     ) -> Any:
         """Search public Spotify metadata across selected categories.
-        
+
         Set compact=True for a concise payload (tracks, artists, albums) optimized
         for LLM context windows and speed.
         """
@@ -330,7 +330,7 @@ def _register_player_tools(server: Any, cookie: str, pool: _PlayerPool | None = 
     @server.tool(annotations=read)
     async def now_playing(compact: bool = False) -> Any:
         """Read playback, available devices, and current music metadata.
-        
+
         Set compact=True for a concise status payload without full device clusters.
         """
         async with _session() as player:
