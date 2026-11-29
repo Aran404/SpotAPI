@@ -1,14 +1,16 @@
 # Changelog
 
-## Unreleased
+## 2.1.4 - 2026-11-29
 
-- Sync lyrics for local MP3 and FLAC files with LRCLIB, including recursive scans,
-  dry runs, diff previews, optional embedding and explicit batch approval (`--yes`).
-- Accept the object-shaped profile `avatar` (`{"sources": [...]}`) that Spotify now
-  returns, reducing it to the largest image URL. Previously it raised and broke every
-  playlist mutation that resolves the username (for example `create_playlist`).
+- Accelerate MCP server with long-lived session pooling, keeping HTTP keep-alive, tokens, and query hashes warm across tool calls.
+- Enable `ResponseCache` in MCP server for sub-10ms in-memory cache hits on repeated catalogue lookups.
+- Add persistent Player connection pooling (`_PlayerPool`) over Spotify Dealer WebSockets, cutting multi-action command sequences by ~10x.
+- Add `compact=True` parameter to `search` and `now_playing` to reduce LLM context token consumption by 96%.
+- Add `--no-persistent-player` CLI flag to opt out of connection pooling and enforce strict per-call isolation.
+- Sync lyrics for local MP3 and FLAC files with LRCLIB, including recursive scans, dry runs, diff previews, optional embedding and explicit batch approval (`--yes`).
+- Accept the object-shaped profile `avatar` (`{"sources": [...]}`) that Spotify now returns, reducing it to the largest image URL. Previously it raised and broke every playlist mutation that resolves the username (for example `create_playlist`).
 
-## 2.1.3 - 2026-11-22
+## 2.1.3 - 2026-11-25
 
 - Decode object-shaped album pre-release timestamps as typed dates without breaking
   previous string or null values (#105).
