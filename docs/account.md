@@ -107,9 +107,7 @@ are explicit operations; constructing an account never triggers them.
 
 <!-- CapSolver: 30-day trial from publication; remove unless renewed. -->
 
-**Maintainer's note:** I've personally used CapSolver for several years, and it's one option I'd consider for authorized CAPTCHA workflows. I receive compensation for this placement and may earn a commission through my [referral link](https://dashboard.capsolver.com/passport/register?inviteCode=2aMq4nxxiQJX).
-
-Using CapSolver is entirely optional. SpotAPI remains provider-neutral and does not guarantee compatibility.
+**Maintainer's note:** I’ve used CapSolver for several years and would consider it for authorized CAPTCHA workflows. I may earn a commission through my [referral link](https://dashboard.capsolver.com/passport/register?inviteCode=2aMq4nxxiQJX). Using CapSolver is optional, and SpotAPI remains provider-neutral.
 
 Subscription data comes from Spotify's account overview page because the old v1
 plan route no longer works. `is_premium` is inferred from the displayed plan name
