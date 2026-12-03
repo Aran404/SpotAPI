@@ -13,6 +13,10 @@
   <strong>Sin aplicación de desarrollador ni clave API para datos públicos.</strong>
 </p>
 
+![SpotAPI Connect controlando un reproductor real de Spotify desde la terminal](assets/cli-connect-demo.gif)
+
+<p align="center"><sub>Connect · Busca, navega y controla un reproductor de Spotify existente desde tu terminal. Spotify reproduce el audio; SpotAPI envía los controles.</sub></p>
+
 <p align="center">
   <a href="#comienza-ahora">Comienza ahora</a> ·
   <a href="#explora-desde-la-terminal">Explora</a> ·
@@ -80,10 +84,6 @@ Estos comandos funcionan sin clave API de desarrollador. Las operaciones de cuen
 ### Connect: controla tu reproductor de Spotify
 
 Connect reúne búsqueda, selección de dispositivo, cola de próximas canciones, reproducción y un registro de actividad en directo en una sesión de terminal diseñada para el teclado. Controla un reproductor de Spotify existente con sesión iniciada; **no** transmite, descarga ni descifra canciones.
-
-![SpotAPI Connect controlando un reproductor real de Spotify desde la terminal](assets/cli-connect-demo.gif)
-
-<p align="center"><sub>Connect · Busca, navega y controla un reproductor de Spotify existente desde tu terminal. Spotify reproduce el audio; SpotAPI envía los controles.</sub></p>
 
 Inicia Connect:
 

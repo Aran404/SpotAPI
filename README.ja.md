@@ -13,6 +13,10 @@
   <strong>公開データの利用に開発者アプリや API キーは不要です。</strong>
 </p>
 
+![ターミナルから実際の Spotify プレーヤーを操作する SpotAPI Connect](assets/cli-connect-demo.gif)
+
+<p align="center"><sub>Connect · ターミナルから既存の Spotify プレーヤーで検索、ナビゲート、操作ができます。音声を再生するのは Spotify で、SpotAPI は操作コマンドを送信します。</sub></p>
+
 <p align="center">
   <a href="#はじめに">はじめに</a> ·
   <a href="#ターミナルで探索する">探索</a> ·
@@ -80,10 +84,6 @@ python -m spotapi playlist items PLAYLIST_ID --limit 10
 ### Connect: Spotify プレーヤーを操作する
 
 Connect は、検索、デバイス選択、次に再生する曲、再生操作、ライブアクティビティログを、キーボード操作しやすい 1 つのターミナルセッションにまとめます。サインイン済みの既存の Spotify プレーヤーを操作するもので、トラックのストリーミング、ダウンロード、復号は**行いません**。
-
-![ターミナルから実際の Spotify プレーヤーを操作する SpotAPI Connect](assets/cli-connect-demo.gif)
-
-<p align="center"><sub>Connect · ターミナルから既存の Spotify プレーヤーで検索、ナビゲート、操作ができます。音声を再生するのは Spotify で、SpotAPI は操作コマンドを送信します。</sub></p>
 
 Connect を起動します:
 

@@ -13,6 +13,10 @@
   <strong>Aucune application développeur ni clé API requise pour les données publiques.</strong>
 </p>
 
+![SpotAPI Connect pilotant un véritable lecteur Spotify depuis le terminal](assets/cli-connect-demo.gif)
+
+<p align="center"><sub>Connect · Recherchez, naviguez et pilotez un lecteur Spotify existant depuis votre terminal. Spotify lit l'audio ; SpotAPI envoie les commandes.</sub></p>
+
 <p align="center">
   <a href="#bien-démarrer">Bien démarrer</a> ·
   <a href="#explorer-dans-le-terminal">Explorer</a> ·
@@ -80,10 +84,6 @@ Ces commandes fonctionnent sans clé API développeur. Les opérations liées à
 ### Connect : pilotez votre lecteur Spotify
 
 Connect rassemble la recherche, la sélection d'appareil, la file d'attente, la lecture et un journal d'activité en direct dans une interface de terminal pensée pour le clavier. Il commande un lecteur Spotify existant sur lequel vous êtes connecté ; il ne **diffuse, télécharge ni déchiffre** les morceaux.
-
-![SpotAPI Connect pilotant un véritable lecteur Spotify depuis le terminal](assets/cli-connect-demo.gif)
-
-<p align="center"><sub>Connect · Recherchez, naviguez et pilotez un lecteur Spotify existant depuis votre terminal. Spotify lit l'audio ; SpotAPI envoie les commandes.</sub></p>
 
 Lancez Connect :
 
