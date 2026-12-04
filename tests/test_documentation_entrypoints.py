@@ -62,7 +62,7 @@ def test_quickstart_points_to_current_anchor() -> None:
 
 # English README Git blob SHA at translation time. Changes to the canonical
 # README must be reviewed against *all* translations, even when only prose changes.
-_ENGLISH_README_BLOB_SHA = "c51fae7fbb887de8360dcaf886b81a48391942b7"
+_ENGLISH_README_BLOB_SHA = "0d141ea364ab75fca2b8678f02da6a86187a73f8"
 _TRANSLATIONS = ("README.pt-BR.md", "README.es.md", "README.fr.md", "README.ja.md")
 _LANGUAGES = ("README.md", *_TRANSLATIONS)
 
@@ -149,10 +149,19 @@ def test_localized_readme_has_full_english_structure(filename: str) -> None:
             ), f"{filename}: missing language-switch link for {language}"
 
 
-def test_readmes_show_python_api_before_terminal_demo() -> None:
+def test_readmes_show_connect_setup_below_terminal_demo() -> None:
+    connect_setup = (
+        "```bash\n"
+        'python -m pip install "spotapi[connect,browser]"\n'
+        "python -m playwright install chromium\n"
+        "python -m spotapi connect\n"
+        "```"
+    )
     for filename in _LANGUAGES:
         readme = (ROOT / filename).read_text(encoding="utf-8")
-        assert readme.index("```python") < readme.index("assets/cli-connect-demo.gif")
+        demo = readme.index("assets/cli-connect-demo.gif")
+        assert _fenced_code(readme[demo:])[0] == connect_setup
+        assert readme.index(connect_setup) < readme.index("```python")
         assert "(docs/no-api-key.md)" in readme
 
 
