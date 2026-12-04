@@ -17,6 +17,16 @@
 
 <p align="center"><sub>Connect · ターミナルから既存の Spotify プレーヤーで検索、ナビゲート、操作ができます。音声を再生するのは Spotify で、SpotAPI は操作コマンドを送信します。</sub></p>
 
+Connect を起動します:
+
+```bash
+python -m pip install "spotapi[connect,browser]"
+python -m playwright install chromium
+python -m spotapi connect
+```
+
+これらのコマンドで初回のブラウザサインインを準備できます。すでに `SPOTIFY_COOKIE` または保存済みの Connect プロファイルがある場合は、`spotapi[connect]` のみをインストールし、ブラウザのダウンロードを省略できます。
+
 <p align="center">
   <a href="#はじめに">はじめに</a> ·
   <a href="#ターミナルで探索する">探索</a> ·
@@ -84,16 +94,6 @@ python -m spotapi playlist items PLAYLIST_ID --limit 10
 ### Connect: Spotify プレーヤーを操作する
 
 Connect は、検索、デバイス選択、次に再生する曲、再生操作、ライブアクティビティログを、キーボード操作しやすい 1 つのターミナルセッションにまとめます。サインイン済みの既存の Spotify プレーヤーを操作するもので、トラックのストリーミング、ダウンロード、復号は**行いません**。
-
-Connect を起動します:
-
-```bash
-python -m pip install "spotapi[connect,browser]"
-python -m playwright install chromium
-python -m spotapi connect
-```
-
-これらのコマンドで初回のブラウザサインインを準備できます。すでに `SPOTIFY_COOKIE` または保存済みの Connect プロファイルがある場合は、`spotapi[connect]` のみをインストールし、ブラウザのダウンロードを省略できます。
 
 `search Daft Punk`、`queue 1`、`pause`、`next`、`seek 1:30` が使えます。`Ctrl+P` でコマンドパレットが開きます。デバイスの選択や設定は [Connect ガイド](docs/connect.md)を参照してください。
 

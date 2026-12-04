@@ -17,6 +17,16 @@
 
 <p align="center"><sub>Connect · Busca, navega y controla un reproductor de Spotify existente desde tu terminal. Spotify reproduce el audio; SpotAPI envía los controles.</sub></p>
 
+Inicia Connect:
+
+```bash
+python -m pip install "spotapi[connect,browser]"
+python -m playwright install chromium
+python -m spotapi connect
+```
+
+Estos comandos permiten iniciar sesión por primera vez desde el navegador. ¿Ya usas `SPOTIFY_COOKIE` o tienes un perfil guardado en Connect? Instala solo `spotapi[connect]` y omite la descarga del navegador.
+
 <p align="center">
   <a href="#comienza-ahora">Comienza ahora</a> ·
   <a href="#explora-desde-la-terminal">Explora</a> ·
@@ -84,16 +94,6 @@ Estos comandos funcionan sin clave API de desarrollador. Las operaciones de cuen
 ### Connect: controla tu reproductor de Spotify
 
 Connect reúne búsqueda, selección de dispositivo, cola de próximas canciones, reproducción y un registro de actividad en directo en una sesión de terminal diseñada para el teclado. Controla un reproductor de Spotify existente con sesión iniciada; **no** transmite, descarga ni descifra canciones.
-
-Inicia Connect:
-
-```bash
-python -m pip install "spotapi[connect,browser]"
-python -m playwright install chromium
-python -m spotapi connect
-```
-
-Estos comandos permiten iniciar sesión por primera vez desde el navegador. ¿Ya usas `SPOTIFY_COOKIE` o tienes un perfil guardado en Connect? Instala solo `spotapi[connect]` y omite la descarga del navegador.
 
 Usa `search Daft Punk`, `queue 1`, `pause`, `next` o `seek 1:30`. `Ctrl+P` abre la paleta de comandos. Consulta la [guía de Connect](docs/connect.md) para seleccionar dispositivos y configurar.
 
