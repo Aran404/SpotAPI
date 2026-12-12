@@ -27,7 +27,7 @@ All prices are **USD** for **30 consecutive days**, starting only when the agree
 | **Supporter** | **$50** | One clearly labeled text link in the README's **Support SpotAPI** section for 30 days. |
 | **Featured Partner** | **$79** | A compact, clearly labeled logo, one-sentence description and tracked link in **Support SpotAPI** for 30 days. |
 | **Developer Bundle** | **$129** | The featured README placement plus one short, contextual sponsor mention in one relevant documentation guide for 30 days. Subject to editorial fit; never inserted into generated API reference pages or code examples. |
-| **Official Integration Partner** | **Custom quote** | A separately scoped, optional provider adapter and documentation. Development, maintenance and any separately negotiated integration exclusivity are priced independently. |
+| **Custom Advertising Campaign** | **Custom quote** | A separately agreed bundle of additional advertising placements across existing README, documentation and website surfaces. No software changes are included. |
 
 All standard placements are **non-exclusive**. There is no fixed cap on the number of sponsor listings, and partners in the same product category may be listed at the same time. Each listing is labeled and linked separately; where needed, listings may be grouped in a compact table to keep the README readable. No sponsor receives category or integration exclusivity unless a separate written agreement explicitly defines the category, surface, term and fee.
 
@@ -37,19 +37,9 @@ All standard placements are **non-exclusive**. There is no fixed cap on the numb
 
 Business advertising uses direct invoicing. [PayPal.Me](https://paypal.me/aranyyz) accepts optional community contributions only; donating does **not** purchase a logo, integration or paid advertisement. Affiliate arrangements and technical work require separate written agreement.
 
-### Exclusive integration partnerships
+### Custom advertising campaigns
 
-For partners whose services are genuinely useful to SpotAPI developers, we can offer more than a logo: **a documented, optional, officially maintained provider integration**. Development and maintenance are scoped and priced separately from advertising. Integration exclusivity is not included in any standard package; it is considered only under a separate written agreement that defines the exact category, adapter, term and fee. All ordinary sponsor placements remain non-exclusive.
-
-**Example (illustrative, not an existing sponsorship):** SpotAPI already exposes the provider-neutral async `CaptchaSolver` protocol for certain account and password-recovery operations. A CAPTCHA service could sponsor the project's only officially maintained provider adapter for that protocol. Developers would supply their own service API key and explicitly select the adapter. Custom solvers and the provider-neutral protocol would continue to work; no commercial provider would be required to use SpotAPI.
-
-Commercial terms are quoted after technical review and normally include:
-
-- **One-time development fee:** adapter implementation, tests, installation instructions and usage example.
-- **Ongoing exclusivity fee:** mutually agreed category and surfaces (for example, the official adapter and paid README placement), with a clearly defined term and renewal price.
-- **Maintenance scope:** what compatibility fixes and support are included, and how work outside that scope is billed.
-
-No exclusivity is perpetual or implied beyond the written term. An expired sponsorship removes promotional placement and exclusive status, **not released code or user functionality**. We will not remove compatibility with custom provider implementations, guarantee third-party challenge acceptance, or claim a provider is necessary when it isn't. Development and exclusivity start only after separate technical and commercial agreement.
+For larger campaigns, we can bundle additional placements across existing README, documentation and website surfaces. The scope, duration and price are agreed in writing before payment. Sponsorship packages buy advertising placement only: **they do not include provider adapters, software development, roadmap changes, or ongoing technical support**.
 
 ## Website and documentation sponsorships
 
@@ -57,7 +47,7 @@ No exclusivity is perpetual or implied beyond the written term. An expired spons
 
 ## How booking works
 
-1. **Use the [sponsorship inquiry page](https://the-open-odyssey.pages.dev/sponsor/#inquiry) or email [aran.inbox.personal@gmail.com](mailto:aran.inbox.personal@gmail.com?subject=SpotAPI%20sponsorship)** with your company/product URL, preferred package, and ideal start date. For an exclusive integration, briefly describe the API/service and requested category.
+1. **Use the [sponsorship inquiry page](https://the-open-odyssey.pages.dev/sponsor/#inquiry) or email [aran.inbox.personal@gmail.com](mailto:aran.inbox.personal@gmail.com?subject=SpotAPI%20sponsorship)** with your company/product URL, preferred package, and ideal start date. For a custom advertising campaign, list the existing surfaces you want included.
 2. We'll confirm fit, availability, the exact placement, price, and start/end dates **in writing** before any payment.
 3. Send your brand name, destination URL (a tracked link is fine), a short description, and, for featured packages, a logo (preferably SVG or transparent PNG). Sponsored claims and links are reviewed before publication.
 4. After the scope is agreed, payment is collected **upfront using a mutually agreed method**. PayPal invoicing is available; another agreed method may be used where practical. The 30-day term begins only when the listing is published on the default branch.
@@ -73,11 +63,11 @@ Featured sponsor listings belong in the README **after the product introduction 
 - Products must be relevant to the project's developer audience. We may decline misleading, unsafe, or unrelated promotions.
 - Sponsorship does not imply endorsement by Spotify, approval of the sponsor's claims, or a requirement to use any paid service with SpotAPI.
 - Category exclusivity covers only the agreed category and **paid README placements** for the stated term. It does not exclude open-source alternatives, user-supplied providers, neutral documentation, or unpaid references.
-- Exclusive integration sponsorship may reserve one **official maintained adapter** in an agreed category during the contract, but never restricts the public protocol, third-party code, custom implementations, or compatibility with existing users. Technical integrations require separate review, tests, documentation and maintenance terms. They must be opt-in, keep credentials under user control, and never silently make paid requests. Sponsorship does not buy changes to core API semantics or hidden preferential behavior.
+- Sponsorship does not buy software development, changes to core API semantics, roadmap priority, hidden preferential behavior, or technical endorsement.
 - When a sponsorship ends, its advertising ends. It does not remove already released functionality or affect users' access to the library.
 
 ## Contact
 
 **[Discuss a sponsorship](https://the-open-odyssey.pages.dev/sponsor/#inquiry)** · [Email directly](mailto:aran.inbox.personal@gmail.com?subject=SpotAPI%20sponsorship) · [View the repository](https://github.com/Aran404/SpotAPI)
 
-For a quick reply, include your product URL, **Supporter / Featured Partner / Developer Bundle / Official Integration Partner**, and your preferred start date. We'll confirm the agreed scope and invoice details directly by email.
+For a quick reply, include your product URL, **Supporter / Featured Partner / Developer Bundle / Custom Advertising Campaign**, and your preferred start date. We'll confirm the agreed scope and invoice details directly by email.
