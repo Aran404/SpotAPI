@@ -29,13 +29,13 @@ All prices are **USD** for **30 consecutive days**, starting only when the agree
 | **Developer Bundle** | **$129** | The featured README placement plus one short, contextual sponsor mention in one relevant documentation guide for 30 days. Subject to editorial fit; never inserted into generated API reference pages or code examples. |
 | **Custom Advertising Campaign** | **Custom quote** | A separately agreed bundle of additional advertising placements across existing README, documentation and website surfaces. No software changes are included. |
 
-All standard placements are **non-exclusive**. There is no fixed cap on the number of sponsor listings, and partners in the same product category may be listed at the same time. Each listing is labeled and linked separately; where needed, listings may be grouped in a compact table to keep the README readable. No sponsor receives category or integration exclusivity unless a separate written agreement explicitly defines the category, surface, term and fee.
+All standard placements are **non-exclusive**. There is no fixed cap on sponsor listings, and multiple providers in the same category may appear simultaneously. No category is currently reserved for any sponsor. Each listing is labeled and linked separately; where needed, listings may be grouped in a compact table to keep the README readable.
 
 **There is no fixed limit on sponsor quantity.** Relevant paid partners can be listed simultaneously, including multiple providers in the same category. Listings remain below the product introduction and working examples, are clearly labeled, and may be arranged compactly as the sponsor list grows. Sponsor content is reviewed for relevance; payment never changes core library behavior or implies endorsement.
 
 **Buying the first placement is deliberately simple:** choose a package, confirm the placement and dates, pay an upfront direct invoice, then measure your own referrals with your tracking URL. We can share dated GitHub traffic or download data if available, but stars, downloads and views are not guaranteed sponsor impressions. If a pilot works, renewal is quoted and agreed separately; there is **no automatic renewal**.
 
-Business advertising uses direct invoicing. [PayPal.Me](https://paypal.me/aranyyz) accepts optional community contributions only; donating does **not** purchase a logo, integration or paid advertisement. Affiliate arrangements and technical work require separate written agreement.
+Business advertising uses direct invoicing. [PayPal.Me](https://paypal.me/aranyyz) accepts optional community contributions only; donating does **not** purchase a logo or paid advertisement. Affiliate arrangements are agreed separately in writing.
 
 ### Custom advertising campaigns
 
