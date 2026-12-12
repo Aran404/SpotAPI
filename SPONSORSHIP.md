@@ -60,7 +60,7 @@ No exclusivity is perpetual or implied beyond the written term. An expired spons
 1. **Use the [sponsorship inquiry page](https://the-open-odyssey.pages.dev/sponsor/#inquiry) or email [aran.inbox.personal@gmail.com](mailto:aran.inbox.personal@gmail.com?subject=SpotAPI%20sponsorship)** with your company/product URL, preferred package, and ideal start date. For an exclusive integration, briefly describe the API/service and requested category.
 2. We'll confirm fit, availability, the exact placement, price, and start/end dates **in writing** before any payment.
 3. Send your brand name, destination URL (a tracked link is fine), a short description, and, for featured packages, a logo (preferably SVG or transparent PNG). Sponsored claims and links are reviewed before publication.
-4. After the scope is agreed, payment is collected **upfront by PayPal invoice**. The 30-day term begins only when the listing is published on the default branch.
+4. After the scope is agreed, payment is collected **upfront using a mutually agreed method**. PayPal invoicing is available; another agreed method may be used where practical. The 30-day term begins only when the listing is published on the default branch.
 5. At the end of the term, the paid listing is removed unless a renewal has been agreed and paid. **There is no automatic renewal.**
 
 If we cannot publish the agreed placement, we will arrange a refund or a new start date by mutual agreement. Where outbound click tracking is available from the sponsor's link, the sponsor can measure referrals independently; we do not promise clicks, customers, sales, or particular results.
