@@ -114,7 +114,7 @@ Studio uses a native WebView. [Studio setup](https://the-open-odyssey.pages.dev/
 
 ## Support SpotAPI
 
-Sponsors help keep SpotAPI free and fund maintenance, testing and documentation. [Become a sponsor](SPONSORSHIP.md).
+Sponsors help keep SpotAPI free and fund maintenance, testing and documentation. **30-day placements start at $50; featured placements start at $79.** [See packages and booking details](SPONSORSHIP.md).
 
 <details open>
 <summary><strong>Sponsors</strong></summary>
