@@ -4,7 +4,7 @@
 
 [SpotAPI](https://github.com/Aran404/SpotAPI) is a free, open-source Spotify library with a typed async API, a terminal interface, and a desktop Studio. Sponsorship pays for maintenance, regression testing, documentation, and keeping the project useful as upstream APIs evolve.
 
-**A low-risk first test:** a 30-day README text link starts at **$50**. The first two paid featured partners can book a 30-day logo placement for **$79**; subsequent bookings are **$149**. [Discuss a placement](https://the-open-odyssey.pages.dev/sponsor/#inquiry) with your product URL and preferred option. No long-term commitment.
+**Simple 30-day packages:** a README text link is **$50**, a featured logo placement is **$79**, and a README + documentation package is **$129**. All packages are non-exclusive by default; any exclusivity requires a separate written agreement. [Discuss a placement](https://the-open-odyssey.pages.dev/sponsor/#inquiry) with your product URL and preferred option. No long-term commitment.
 
 ## Who you reach
 
@@ -24,15 +24,14 @@ All prices are **USD** for **30 consecutive days**, starting only when the agree
 
 | Package | Price | Included |
 |---|---:|---|
-| **Supporter** | **$50** | One labeled text link in the README's **Support SpotAPI** section. |
-| **Founding Featured Partner** · first 2 paid bookings | **$79** | A compact, labeled sponsor logo, one-sentence description and one tracked link in **Support SpotAPI**. |
-| **Featured Partner** · standard rate | **$149** | The same 30-day featured placement, for bookings after the two founding slots are taken. |
-| **Category Exclusive** | **$199** | A featured placement plus no competing **paid README placements** in one agreed product category during the term. |
-| **Exclusive Integration Partner** | **Custom quote** | A separately scoped, optional provider adapter and documentation, plus any agreed advertising and limited-term exclusivity. Engineering and ongoing maintenance are priced separately. |
+| **Supporter** | **$50** | One clearly labeled text link in the README's **Support SpotAPI** section for 30 days. |
+| **Featured Partner** | **$79** | A compact, clearly labeled logo, one-sentence description and tracked link in **Support SpotAPI** for 30 days. |
+| **Developer Bundle** | **$129** | The featured README placement plus one short, contextual sponsor mention in one relevant documentation guide for 30 days. Subject to editorial fit; never inserted into generated API reference pages or code examples. |
+| **Official Integration Partner** | **Custom quote** | A separately scoped, optional provider adapter and documentation. Development, maintenance and any separately negotiated integration exclusivity are priced independently. |
 
-The **$79 founding rate** applies to the first two paid featured partners' initial 30-day bookings only. Slots are reserved after scope and payment are agreed, not by sending an inquiry. Once those slots are booked, the $149 standard rate applies. Ask us to confirm current founding-rate eligibility and availability before booking.
+All standard placements are **non-exclusive**. There is no fixed cap on the number of sponsor listings, and partners in the same product category may be listed at the same time. Each listing is labeled and linked separately; where needed, listings may be grouped in a compact table to keep the README readable. No sponsor receives category or integration exclusivity unless a separate written agreement explicitly defines the category, surface, term and fee.
 
-We keep at most **three featured logos** in the README at once to preserve readability; Supporters use text links. All paid listings remain below the product introduction and working examples. Sponsor content is reviewed for relevance; payment never changes core library behavior or implies endorsement.
+**There is no fixed limit on sponsor quantity.** Relevant paid partners can be listed simultaneously, including multiple providers in the same category. Listings remain below the product introduction and working examples, are clearly labeled, and may be arranged compactly as the sponsor list grows. Sponsor content is reviewed for relevance; payment never changes core library behavior or implies endorsement.
 
 **Buying the first placement is deliberately simple:** choose a package, confirm the placement and dates, pay an upfront direct invoice, then measure your own referrals with your tracking URL. We can share dated GitHub traffic or download data if available, but stars, downloads and views are not guaranteed sponsor impressions. If a pilot works, renewal is quoted and agreed separately; there is **no automatic renewal**.
 
@@ -40,7 +39,7 @@ Business advertising uses direct invoicing. [PayPal.Me](https://paypal.me/aranyy
 
 ### Exclusive integration partnerships
 
-For partners whose services are genuinely useful to SpotAPI developers, we can offer more than a logo: **a documented, optional, officially maintained provider integration with category exclusivity**. The partner becomes the sole *official turnkey adapter* in the agreed integration category for the contract term, alongside a featured README placement. This is distinct from the $199 **Category Exclusive** tier, which covers **paid README advertising only**.
+For partners whose services are genuinely useful to SpotAPI developers, we can offer more than a logo: **a documented, optional, officially maintained provider integration**. Development and maintenance are scoped and priced separately from advertising. Integration exclusivity is not included in any standard package; it is considered only under a separate written agreement that defines the exact category, adapter, term and fee. All ordinary sponsor placements remain non-exclusive.
 
 **Example (illustrative, not an existing sponsorship):** SpotAPI already exposes the provider-neutral async `CaptchaSolver` protocol for certain account and password-recovery operations. A CAPTCHA service could sponsor the project's only officially maintained provider adapter for that protocol. Developers would supply their own service API key and explicitly select the adapter. Custom solvers and the provider-neutral protocol would continue to work; no commercial provider would be required to use SpotAPI.
 
@@ -81,4 +80,4 @@ Featured sponsor listings belong in the README **after the product introduction 
 
 **[Discuss a sponsorship](https://the-open-odyssey.pages.dev/sponsor/#inquiry)** · [Email directly](mailto:aran.inbox.personal@gmail.com?subject=SpotAPI%20sponsorship) · [View the repository](https://github.com/Aran404/SpotAPI)
 
-For a quick reply, include your product URL, **Supporter / Founding Featured / Featured / Category Exclusive / Exclusive Integration Partner**, and your preferred start date. We'll confirm the agreed scope and invoice details directly by email.
+For a quick reply, include your product URL, **Supporter / Featured Partner / Developer Bundle / Official Integration Partner**, and your preferred start date. We'll confirm the agreed scope and invoice details directly by email.
