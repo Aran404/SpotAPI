@@ -62,7 +62,7 @@ def test_quickstart_points_to_current_anchor() -> None:
 
 # English README Git blob SHA at translation time. Changes to the canonical
 # README must be reviewed against *all* translations, even when only prose changes.
-_ENGLISH_README_BLOB_SHA = "0d141ea364ab75fca2b8678f02da6a86187a73f8"
+_ENGLISH_README_BLOB_SHA = "8aa42929ce5a6212e8da60e48018a51b3ba38cba"
 _TRANSLATIONS = ("README.pt-BR.md", "README.es.md", "README.fr.md", "README.ja.md")
 _LANGUAGES = ("README.md", *_TRANSLATIONS)
 

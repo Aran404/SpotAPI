@@ -114,12 +114,23 @@ Studio はネイティブの WebView を使用します。プラットフォー�
 
 ## SpotAPI を支援する
 
-スポンサーは SpotAPI の無料提供を支え、メンテナンス、テスト、ドキュメントの資金を提供します。[スポンサーになる](SPONSORSHIP.md)。
+スポンサーは SpotAPI の無料提供を支え、メンテナンス、テスト、ドキュメントの資金を提供します。**30 日間の掲載は $50 から、注目枠は $79 から。** [プランと申し込みの詳細を見る](SPONSORSHIP.md)。
 
 <details open>
 <summary><strong>スポンサー</strong></summary>
 
 <!-- Each sponsor gets a separate table. Add new cards before the closing details tag. -->
+
+<table>
+  <tr>
+    <td width="100%">
+      <p align="center"><a href="https://proxys.io/?refid=463043"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sponsors/proxys-light.webp"><img src="assets/sponsors/proxys-dark.webp" width="220" alt="PROXYS.IO"></picture></a></p>
+      <p>2016 年から 240 以上の国で住宅用、モバイル、ISP、データセンターの各プロキシを提供。柔軟な IP ローテーション、HTTP(S)/SOCKS5 対応、API アクセス、開発者や自動化プロジェクト向けの無料トライアルが利用できます。</p>
+      <p><strong>SpotAPI ユーザー限定割引:</strong> <code>SPOT</code> — データセンタープロキシが 10% オフ; <code>SPOTREZ</code> — GB 単位で課金される住宅用プロキシが 35% オフ。</p>
+      <sub>有料スポンサー · アフィリエイトリンク。購入により SpotAPI が報酬を受け取る場合があります。</sub>
+    </td>
+  </tr>
+</table>
 
 <table>
   <tr>

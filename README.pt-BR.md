@@ -114,12 +114,23 @@ O Studio usa uma WebView nativa. A [configuração do Studio](https://the-open-o
 
 ## Apoie o SpotAPI
 
-Os patrocinadores ajudam a manter o SpotAPI gratuito e financiam manutenção, testes e documentação. [Torne-se um patrocinador](SPONSORSHIP.md).
+Os patrocinadores ajudam a manter o SpotAPI gratuito e financiam manutenção, testes e documentação. **As inserções de 30 dias custam a partir de $50; as inserções em destaque, a partir de $79.** [Veja os pacotes e detalhes da contratação](SPONSORSHIP.md).
 
 <details open>
 <summary><strong>Patrocinadores</strong></summary>
 
 <!-- Each sponsor gets a separate table. Add new cards before the closing details tag. -->
+
+<table>
+  <tr>
+    <td width="100%">
+      <p align="center"><a href="https://proxys.io/?refid=463043"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sponsors/proxys-light.webp"><img src="assets/sponsors/proxys-dark.webp" width="220" alt="PROXYS.IO"></picture></a></p>
+      <p>Proxies residenciais, móveis, de ISP e de datacenter em mais de 240 países desde 2016, com rotação flexível de IP, suporte a HTTP(S)/SOCKS5, acesso à API e teste gratuito para desenvolvedores e projetos de automação.</p>
+      <p><strong>Descontos exclusivos para usuários do SpotAPI:</strong> <code>SPOT</code> — 10% de desconto em proxies de datacenter; <code>SPOTREZ</code> — 35% de desconto em proxies residenciais cobrados por GB.</p>
+      <sub>Patrocínio pago · Link de afiliado. O SpotAPI pode receber uma comissão pelas compras.</sub>
+    </td>
+  </tr>
+</table>
 
 <table>
   <tr>
