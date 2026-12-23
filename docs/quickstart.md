@@ -70,6 +70,8 @@ async def explore() -> None:
 Call `await explore()` from an async application or `asyncio.run(explore())` from
 a script. Use `Public` for one-shot work and `Catalogue` for related operations.
 
+For an optional HTTP proxy, see [proxy configuration](proxy.md).
+
 ## Synchronous scripts
 
 ```python

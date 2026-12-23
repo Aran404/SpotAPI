@@ -25,20 +25,7 @@ asyncio.run(show_favorites())
 ```
 
 `Private.from_cookies` also accepts `proxy` and `language` keyword arguments.
-
-!!! note "Sponsored resource: PROXYS.IO"
-    [PROXYS.IO](https://proxys.io/?refid=463043) has been providing residential, mobile,
-    ISP and datacenter proxies across 240+ countries since 2016. Flexible IP rotation,
-    HTTP(S) and SOCKS5 support, API access and a free trial for developers and
-    automation projects.
-
-    **Exclusive discounts for SpotAPI users:**
-
-    - **SPOT** — 10% off datacenter proxies.
-    - **SPOTREZ** — 35% off residential proxies billed per GB.
-
-    Paid sponsor · Affiliate link. SpotAPI may earn a commission from purchases.
-    A paid proxy is not required to use SpotAPI.
+See [proxy configuration](proxy.md) for examples.
 
 Catch `LoginExpired` to ask the user for a fresh Spotify session:
 

@@ -30,6 +30,7 @@ nav:
       - First result: quickstart.md
       - Spotify Python without an API key: no-api-key.md
       - Coming from Spotipy: from-spotipy.md
+      - Proxy configuration: proxy.md
       - Troubleshooting: troubleshooting.md
   - Build something:
       - Catalogue and search: catalogue.md
