@@ -109,5 +109,4 @@ support, API access and a free trial for developers and automation projects.
 
 *Paid sponsor · Affiliate link. SpotAPI may earn a commission from purchases.*
 
-A paid proxy is not required to use SpotAPI; provider-specific compatibility
-has not been verified.
+A paid proxy is not required to use SpotAPI.
