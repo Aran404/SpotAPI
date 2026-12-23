@@ -96,17 +96,18 @@ availability and compatibility are not guaranteed.
 
 ## Optional proxy provider
 
-!!! note "Sponsored resource: PROXYS.IO"
-    [PROXYS.IO](https://proxys.io/?refid=463043){ rel="sponsored nofollow" } has been providing residential, mobile,
-    ISP and datacenter proxies across 240+ countries since 2016. Flexible IP rotation,
-    HTTP(S) and SOCKS5 support, API access and a free trial for developers and
-    automation projects.
+**Sponsored resource:** <a href="https://proxys.io/?refid=463043" rel="sponsored nofollow">PROXYS.IO</a>
 
-    **Exclusive discounts for SpotAPI users:**
+PROXYS.IO has been providing residential, mobile, ISP and datacenter proxies
+across 240+ countries since 2016. Flexible IP rotation, HTTP(S) and SOCKS5
+support, API access and a free trial for developers and automation projects.
 
-    - **SPOT** — 10% off datacenter proxies.
-    - **SPOTREZ** — 35% off residential proxies billed per GB.
+**Exclusive discounts for SpotAPI users:**
 
-    Paid sponsor · Affiliate link. SpotAPI may earn a commission from purchases.
-    A paid proxy is not required to use SpotAPI; provider-specific compatibility
-    has not been verified.
+- **SPOT** — 10% off datacenter proxies.
+- **SPOTREZ** — 35% off residential proxies billed per GB.
+
+*Paid sponsor · Affiliate link. SpotAPI may earn a commission from purchases.*
+
+A paid proxy is not required to use SpotAPI; provider-specific compatibility
+has not been verified.
