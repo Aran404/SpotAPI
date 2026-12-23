@@ -124,6 +124,17 @@ Sponsors help keep SpotAPI free and fund maintenance, testing and documentation.
 <table>
   <tr>
     <td width="100%">
+      <p align="center"><a href="https://proxys.io/?refid=463043"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sponsors/proxys-light.webp"><img src="assets/sponsors/proxys-dark.webp" width="220" alt="PROXYS.IO"></picture></a></p>
+      <p>Residential, mobile, ISP and datacenter proxies across 240+ countries since 2016, with flexible IP rotation, HTTP(S)/SOCKS5 support, API access and a free trial for developers and automation projects.</p>
+      <p><strong>Exclusive discounts for SpotAPI users:</strong> <code>SPOT</code> — 10% off datacenter proxies; <code>SPOTREZ</code> — 35% off residential proxies billed per GB.</p>
+      <sub>Paid sponsor · Affiliate link. SpotAPI may earn a commission from purchases.</sub>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="100%">
       <p align="center"><a href="https://www.rapidproxy.io/?code=Z89BQULDV"><img src="assets/sponsors/rapidproxy.webp" width="220" alt="RapidProxy"></a></p>
       <p>Reliable residential proxies for Python automation and web data collection. 90M+ IPs, global targeting, rotating &amp; sticky sessions, and HTTP(S)/SOCKS5 support.</p>
       <sub>Paid sponsor · Affiliate link. SpotAPI may earn a commission from purchases.</sub>
